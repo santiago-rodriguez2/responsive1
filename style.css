@@ -1,0 +1,26 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.carousel-item {
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+
+.list-group-item {
+  transition: background-color 0.2s ease-in-out;
+}
+
+.list-group-item:hover {
+  background-color: #e9ecef;
+}
+
+p {
+  text-align: justify;
+}
